@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="個人介紹網頁 - 關於我的興趣、特長與夢想" />
+  <title>關於我 | My Personal Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">🧽 比奇堡的士平</div>
+      <ul class="nav-links">
+        <li><a href="#about" id="nav-about">關於我</a></li>
+        <li><a href="#hobbies" id="nav-hobbies">興趣</a></li>
+        <li><a href="#skills" id="nav-skills">特長</a></li>
+        <li><a href="#dream" id="nav-dream">夢想</a></li>
+        <li><a href="#contact" id="nav-contact">聯絡</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="avatar-wrap" id="avatar-wrap">
+        <div class="avatar-ring"></div>
+        <img src="avatar.jpg" alt="個人頭像" class="avatar-img" id="avatar-img" />
+        <div class="avatar-status">👋</div>
+      </div>
+      <div class="hero-text">
+        <p class="hero-greeting" id="hero-greeting">哈囉，我是</p>
+        <h1 class="hero-name" id="hero-name">
+          <span class="name-highlight">士平</span>
+        </h1>
+        <p class="hero-subtitle" id="typewriter-text"></p>
+        <div class="hero-badges">
+          <span class="badge" id="badge-1">🎓 學生</span>
+          <span class="badge" id="badge-2">🧽 海綿寶寶粉絲</span>
+          <span class="badge" id="badge-3">🌊 比奇堡居民</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#about" class="btn-primary" id="cta-learn">了解更多</a>
+          <a href="#contact" class="btn-secondary" id="cta-contact">聯絡我</a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scroll-indicator">
+      <div class="scroll-arrow"></div>
+      <p>向下捲動</p>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">🧽 About Me</span>
+        <h2 class="section-title">關於海綿寶寶士平</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="section-illust" data-aos="fade-up">
+        <img src="about_ocean.png" alt="海底珊瑚插圖" class="illust-img illust-about" />
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card" data-aos="fade-right">
+          <div class="about-icon">🧽</div>
+          <h3>自我介紹</h3>
+          <p>大家好！我是士平，來自鲑魚碗比奇堡的高中生！就像海綿寶寶一樣，我每天都充滿阻力與熱情，深信「我准備好了！」</p>
+        </div>
+        <div class="about-card glass-card" data-aos="fade-up">
+          <div class="about-icon">🐌</div>
+          <h3>學習態度</h3>
+          <p>像蓋瑞對粗魚黃金魚的執著一樣，我對學習永不放棄！學校里的每一門科目都是我通往更大海洋的階滞。</p>
+        </div>
+        <div class="about-card glass-card" data-aos="fade-left">
+          <div class="about-icon">🌟</div>
+          <h3>個人特質</h3>
+          <p>樂觀、熱情、不屈不撇——這就是我！就像海綿寶寶面對海里威尼，我也常以快樂的心態迎接一切挑戰！ツ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOBBIES SECTION ===== -->
+  <section class="section section-dark" id="hobbies">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">🌊 Hobbies</span>
+        <h2 class="section-title">海底的興趣</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="hobbies-grid">
+
+        <div class="hobby-card" id="hobby-music" data-aos="zoom-in" data-delay="0">
+          <div class="hobby-img-wrap">
+            <img src="music.png" alt="音樂" class="hobby-img" />
+            <div class="hobby-overlay">
+              <span class="hobby-emoji">🎸</span>
+            </div>
+          </div>
+          <div class="hobby-info">
+            <h3>🎵 音樂</h3>
+            <p>就像海綿寶寶用鼻子吹泡泡一樣，我用音樂表達自己！彈奏吉他是我最愛的海底消遣，每個音符都是比奇堡的旋律。</p>
+            <div class="hobby-tags">
+              <span>🎸 吉他</span>
+              <span>🫧 泡泡旋律</span>
+              <span>🎤 演唱</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hobby-card" id="hobby-travel" data-aos="zoom-in" data-delay="150">
+          <div class="hobby-img-wrap">
+            <img src="travel.png" alt="旅行" class="hobby-img" />
+            <div class="hobby-overlay">
+              <span class="hobby-emoji">🌊</span>
+            </div>
+          </div>
+          <div class="hobby-info">
+            <h3>🌊 探索比奇堡</h3>
+            <p>跟著海綿寶寶遊遍整個比奇堡！從鳳梨屋到蟹堡王，從珊瑚礁到海溝，每個角落都有驚喜在等著我。</p>
+            <div class="hobby-tags">
+              <span>🍍 鳳梨屋</span>
+              <span>🦀 蟹堡王</span>
+              <span>🪸 珊瑚礁</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hobby-card" id="hobby-reading" data-aos="zoom-in" data-delay="300">
+          <div class="hobby-img-wrap">
+            <img src="reading.png" alt="閱讀" class="hobby-img" />
+            <div class="hobby-overlay">
+              <span class="hobby-emoji">📚</span>
+            </div>
+          </div>
+          <div class="hobby-info">
+            <h3>📚 閱讀</h3>
+            <p>像蓋瑞一樣靜靜地享受閱讀的樂趣！每一本書都是通往新海底世界的大門，讓我的思維像水母一樣自由漂浮。</p>
+            <div class="hobby-tags">
+              <span>🐌 蓋瑞的智慧</span>
+              <span>🪼 水母圖鑑</span>
+              <span>🧠 海洋知識</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Skills</span>
+        <h2 class="section-title">我的特長</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="skills-illust" data-aos="zoom-in">
+        <img src="skills_guitar.png" alt="吉他演奏插圖" class="illust-img illust-skills" />
+      </div>
+      <div class="skills-layout">
+        <div class="skills-list" data-aos="fade-right">
+          <div class="skill-item" id="skill-guitar">
+            <div class="skill-header">
+              <span class="skill-icon">🎸</span>
+              <span class="skill-name">吉他演奏</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-item" id="skill-english">
+            <div class="skill-header">
+              <span class="skill-icon">🌐</span>
+              <span class="skill-name">英語溝通</span>
+              <span class="skill-percent">78%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="78"></div>
+            </div>
+          </div>
+          <div class="skill-item" id="skill-coding">
+            <div class="skill-header">
+              <span class="skill-icon">💻</span>
+              <span class="skill-name">程式設計</span>
+              <span class="skill-percent">70%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="70"></div>
+            </div>
+          </div>
+          <div class="skill-item" id="skill-art">
+            <div class="skill-header">
+              <span class="skill-icon">🎨</span>
+              <span class="skill-name">繪畫設計</span>
+              <span class="skill-percent">65%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="65"></div>
+            </div>
+          </div>
+          <div class="skill-item" id="skill-photo">
+            <div class="skill-header">
+              <span class="skill-icon">📷</span>
+              <span class="skill-name">攝影技術</span>
+              <span class="skill-percent">72%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="72"></div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-cards" data-aos="fade-left">
+          <div class="stat-card glass-card" id="stat-years">
+            <div class="stat-number" data-count="5">0</div>
+            <div class="stat-label">🧽 年學習經歷</div>
+          </div>
+          <div class="stat-card glass-card" id="stat-projects">
+            <div class="stat-number" data-count="12">0</div>
+            <div class="stat-label">🍔 完成的專案</div>
+          </div>
+          <div class="stat-card glass-card" id="stat-countries">
+            <div class="stat-number" data-count="8">0</div>
+            <div class="stat-label">🌊 探索的海域</div>
+          </div>
+          <div class="stat-card glass-card" id="stat-books">
+            <div class="stat-number" data-count="50">0</div>
+            <div class="stat-label">📚 閱讀書籍數量</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DREAM SECTION ===== -->
+  <section class="section section-gradient" id="dream">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">🌊 My Dream</span>
+        <h2 class="section-title">海底大夢想</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="dream-content" data-aos="fade-up">
+        <div class="dream-illust-wrap">
+          <img src="dream_stage.png" alt="夢想舞台插圖" class="illust-img illust-dream" />
+        </div>
+        <div class="dream-main glass-card">
+          <div class="dream-emoji">🧽</div>
+          <h3>成為比奇堡最厲害的音樂人</h3>
+          <p>就像海綿寶寶夢想成為蟹堡王的廚師一樣，我的夢想是跟著吉他游遍整個海底世界！用音樂與每一個海洋生物交流，讓全世界都聽見比奇堡的美妙音符。</p>
+          <p>除了音樂，我也希望能像海綿寶寶和派大星一樣，找到屬於自己的海底天地，和最好的朋友一起享受每一天！😄</p>
+          <div class="dream-timeline">
+            <div class="timeline-item" id="timeline-1">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <strong>🌺 現在</strong>
+                <p>努力學習、充實自己</p>
+              </div>
+            </div>
+            <div class="timeline-item" id="timeline-2">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <strong>🍍 大學</strong>
+                <p>音樂與多媒體設計系</p>
+              </div>
+            </div>
+            <div class="timeline-item" id="timeline-3">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <strong>🌊 未來</strong>
+                <p>比奇堡傳奇音樂人</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">聯絡我</h2>
+        <div class="section-divider"></div>
+        <div class="contact-illust" data-aos="fade-up">
+          <img src="contact_ocean.png" alt="海底聯絡插圖" class="illust-img illust-contact" />
+        </div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="contact-card glass-card" id="contact-email">
+            <span class="contact-icon">📧</span>
+            <div>
+              <strong>電子郵件</strong>
+              <p>hello@example.com</p>
+            </div>
+          </div>
+          <div class="contact-card glass-card" id="contact-ig">
+            <span class="contact-icon">📸</span>
+            <div>
+              <strong>Instagram</strong>
+              <p>@mypage_example</p>
+            </div>
+          </div>
+          <div class="contact-card glass-card" id="contact-school">
+            <span class="contact-icon">🏫</span>
+            <div>
+              <strong>學校</strong>
+              <p>某某高中 三年二班</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap" data-aos="fade-left">
+          <form class="contact-form glass-card" id="contact-form">
+            <h3>傳送訊息給我</h3>
+            <div class="form-group">
+              <label for="input-name">你的名字</label>
+              <input type="text" id="input-name" placeholder="請輸入名字" required />
+            </div>
+            <div class="form-group">
+              <label for="input-email">電子郵件</label>
+              <input type="email" id="input-email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="input-message">訊息內容</label>
+              <textarea id="input-message" rows="4" placeholder="你想說什麼？" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary" id="btn-submit">送出訊息 ✉️</button>
+            <div class="form-success" id="form-success" style="display:none;">
+              ✅ 訊息已送出！謝謝你的留言！
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <p>🧽 用愛製作 by 士平 &copy; 2024 🍍</p>
+      <p class="footer-sub">來自比奇堡的問候 🌊 I'm ready！</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
